@@ -1,6 +1,4 @@
 import json
-
-
 def lambda_handler(event, context):
     name = event.get("name", "World") if isinstance(event, dict) else "World"
     return {
